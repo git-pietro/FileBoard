@@ -1,9 +1,3 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
-
-# Run and deploy your AI Studio app
-
 This contains everything you need to run your app locally.
 
 View your app in AI Studio: https://ai.studio/apps/178a81ce-eff1-4321-b791-23c78b3fc80a
